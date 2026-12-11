@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://downhallow.onrender.com/sitemap.xml
